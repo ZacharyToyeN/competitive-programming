@@ -1,0 +1,92 @@
+AHHHHHHHHHHh
+To submit:
+
+
+To try:
+https://dmoj.ca/problem/waterloo2023wa <- what the frick? idk
+https://dmoj.ca/problem/wordle <- looks intersting
+https://dmoj.ca/problem/ccc23s4 <- I failed . . . so I make a come back
+https://dmoj.ca/problem/acc3p4 <- a really basic lazy segtree 15p
+https://dmoj.ca/problem/segments <- Theory: Use line sweep then line sweep again. in O(N^2) 20p
+https://dmoj.ca/problem/btoi14p5 <- 15p intersting graph theory problem, use of portals
+https://dmoj.ca/problem/ccc05j5
+https://dmoj.ca/problem/levvesegtree <- implect segtree haven't learned yet
+https://dmoj.ca/problem/noi02p1 <- 15p DSU but hard
+https://dmoj.ca/problem/btoi10p6 <- solve minesweeper 15p
+https://dmoj.ca/problem/bts19p3
+https://dmoj.ca/problem/cheerio3p3
+https://dmoj.ca/problem/ccc16s4 <- loss all hope ye who try to find the dp transition
+https://dmoj.ca/problem/cco09p3 <- graph theory kinda
+https://dmoj.ca/problem/dpj <- 12p dp, scary af 3d dp (send help)
+
+
+
+working on:
+ac19p4.ccp
+dmpg16s4.cpp <- dp hurts me
+ccc23s4.cpp <- didnt start but i should do it
+dpe.cpp <- needs a different approach
+dmopc15c2p3.cpp <- 6.3/7 2 cases wrong
+dmopc16c3p3.cpp <- 10p dp I'm not sure about
+cses1193.cpp <- too expensive rn, use bfs
+dmopc14c6p3.cpp <- being dumb rn 7p
+noi00p4.py (don't use a trie)
+
+===To ask balint for help later===
+
+
+
+
+
+To finish later (FAILED):
+ccc09s5.cpp <- just rotate the array...
+dmpg16s2.cpp
+ccc24p3.cpp
+uhcc1p5.cpp
+ccc21j4.cpp
+ccc04s5.cpp <- 8/10p for dp (would say its worth 10.5p - 11p)
+dmopc23c1p3.cpp <- Too many queries
+dmopc23c1p4.cpp <- got 2 subtasks
+waterloo2023wc.cpp <- greedy?
+cco18p4.cpp <- 2d binary search using queries
+naq15a.cpp <- not sure, more math
+bfs17p2.cpp <- wierd math 7p
+yac1p1.cpp <- I swear my first attempt did it correctly. . .I blame % MOD
+dmopc17c4p3.cpp <- 2nd longest path in a tree
+dmopc19c4p3 <- what the actual frick
+dmopc14c4p4.cpp <- 12p TLEs N*M time complexity isn't correct
+dmopc21c9p2.cpp <- strings 7p
+dmpg17g2.cpp
+dmopc14c4p3.cpp
+monkeymotel.cpp <- skill issused 12p small to large merge
+dmopc15c1p5.cpp <- 50%, needs optimization
+dmopc15c1p3.cpp <- WA on 1 test case, 95% done
+qccp1.cpp <- game theory dp
+1829E.cpp <- MLE on a fixed graph . . . [1e3 + 5][1e3 + 5]
+1818D.cpp <- cycle dectection
+1818C.cpp <- prefix + brute force? (maybe segtree)
+cses1753.cpp <- rolling polynomial hash
+ccc14s4.cpp <- 15p line sweep + cord compression + segtree
+dmopc14c4p6.cpp <- tree dp 10p
+dmopc20c6p2.cpp
+dmopc15c4p3.cpp
+bts17p3.cpp <- 90/100 2 cases wrong, algorithm wrong
+dpf.py <- 0/7 DP too slow, and string array is too FAT
+acmtryouts3e.py <- probably not possible 64MB limit, no python passes
+halloween14p2.py <- 5/100 stack + prefix 12p
+halloween14p4.py <- 20p dp + graph Not so simple eh? (not trying again)
+dmopc18c2p3.py <- idk why 10p
+dmopc15c6p4.py <- WA, no idea why 10p
+dmopc14ce1p3.py <- WA, just bad 10p
+dmopc14ce1p4.py <- 9.9/10 . . . probably something wrong with my math
+ccc20s2.py <- 8.33/10 TLE case 6, 7 BFS to slow? NEED TO MAKE GRAPH FIRST not call things
+thicc17p6.py <- 7.5/15 Graph Theory (15p) how to not use sorted()
+det.py <- Matrix determinant, can't be done in Python probably (15p)
+ccc15s2.py
+dmopc13c3p3.py <- damn it Balint hacked my solution
+
+
+
+Questioning point values:
+https://dmoj.ca/problem/bf4 != https://dmoj.ca/problem/emojisearch bf4 should be like 7p
+https://dmoj.ca/problem/dmpg16g1 15p -> 12p just realize that 3 is optimal and no extra is optimal

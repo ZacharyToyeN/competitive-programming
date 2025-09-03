@@ -1,0 +1,7 @@
+.vscode
+tempCodeRunnerFile.*
+
+# Executables
+*.exe
+*.out
+*.app

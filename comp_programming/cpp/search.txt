@@ -1,0 +1,189 @@
+2 5 3
+1 2 3 4 5
+2 1 4
+1 2 5 7
+2 1 5got in 1 at 131072
+got in 2 at 131073
+got in 3 at 131074
+got in 4 at 131075
+got in 5 at 131076
+Segtree Non-0s
+Segtree [1] = 15
+Segtree [2] = 15
+Segtree [4] = 15
+Segtree [8] = 15
+Segtree [16] = 15 
+Segtree [32] = 15
+Segtree [64] = 15
+Segtree [128] = 15
+Segtree [256] = 15
+Segtree [512] = 15
+Segtree [1024] = 15
+Segtree [2048] = 15
+Segtree [4096] = 15
+Segtree [8192] = 15
+Segtree [16384] = 15
+Segtree [32768] = 10
+Segtree [32769] = 5
+Segtree [65536] = 3
+Segtree [65537] = 7
+Segtree [65538] = 5
+Segtree [131072] = 1
+Segtree [131073] = 2
+Segtree [131074] = 3
+Segtree [131075] = 4
+Segtree [131076] = 5
+
+Querying 1 Segment 0, 131071 Sum is 15
+Querying 2 Segment 0, 65535 Sum is 15
+Querying 4 Segment 0, 32767 Sum is 15
+Querying 8 Segment 0, 16383 Sum is 15
+Querying 16 Segment 0, 8191 Sum is 15
+Querying 32 Segment 0, 4095 Sum is 15
+Querying 64 Segment 0, 2047 Sum is 15
+Querying 128 Segment 0, 1023 Sum is 15
+Querying 256 Segment 0, 511 Sum is 15
+Querying 512 Segment 0, 255 Sum is 15
+Querying 1024 Segment 0, 127 Sum is 15
+Querying 2048 Segment 0, 63 Sum is 15
+Querying 4096 Segment 0, 31 Sum is 15
+Querying 8192 Segment 0, 15 Sum is 15
+Querying 16384 Segment 0, 7 Sum is 15
+Querying 32768 Segment 0, 3 Sum is 10
+ Contains idx 32768 which is segment 0, 3 Addition of 10
+Querying 32769 Segment 3, 7 Sum is 5
+Querying 65538 Segment 3, 5 Sum is 5
+Querying 131076 Segment 3, 4 Sum is 5
+ Contains idx 131076 which is segment 3, 4 Addition of 5
+Querying 131077 Segment 4, 5 Sum is 0
+returning 5
+Querying 65539 Segment 5, 7 Sum is 0
+returning 5
+returning 15
+Querying 16385 Segment 7, 15 Sum is 0
+returning 15
+Querying 8193 Segment 15, 31 Sum is 0
+returning 15
+Querying 4097 Segment 31, 63 Sum is 0
+returning 15
+Querying 2049 Segment 63, 127 Sum is 0
+returning 15
+Querying 1025 Segment 127, 255 Sum is 0
+returning 15
+Querying 513 Segment 255, 511 Sum is 0
+returning 15
+Querying 257 Segment 511, 1023 Sum is 0
+returning 15
+Querying 129 Segment 1023, 2047 Sum is 0
+returning 15
+Querying 65 Segment 2047, 4095 Sum is 0
+returning 15
+Querying 33 Segment 4095, 8191 Sum is 0
+returning 15
+Querying 17 Segment 8191, 16383 Sum is 0
+returning 15
+Querying 9 Segment 16383, 32767 Sum is 0
+returning 15
+Querying 5 Segment 32767, 65535 Sum is 0
+returning 15
+Querying 3 Segment 65535, 131071 Sum is 0
+returning 15
+15
+Updating segtree[65537] from 7 to 21
+Ret Updating segtree[32768]  to 21 from 10
+Updating segtree[65538] from 5 to 19
+Ret Updating segtree[32769]  to 19 from 5
+Ret Updating segtree[16384]  to 40 from 15
+Ret Updating segtree[8192]  to 40 from 15
+Ret Updating segtree[4096]  to 40 from 15
+Ret Updating segtree[2048]  to 40 from 15
+Ret Updating segtree[1024]  to 40 from 15
+Ret Updating segtree[512]  to 40 from 15
+Ret Updating segtree[256]  to 40 from 15
+Ret Updating segtree[128]  to 40 from 15
+Ret Updating segtree[64]  to 40 from 15
+Ret Updating segtree[32]  to 40 from 15
+Ret Updating segtree[16]  to 40 from 15
+Ret Updating segtree[8]  to 40 from 15
+Ret Updating segtree[4]  to 40 from 15
+Ret Updating segtree[2]  to 40 from 15
+Ret Updating segtree[1]  to 40 from 15
+
+Querying 1 Segment 0, 131071 Sum is 40
+Querying 2 Segment 0, 65535 Sum is 40
+Querying 4 Segment 0, 32767 Sum is 40
+Querying 8 Segment 0, 16383 Sum is 40
+Querying 16 Segment 0, 8191 Sum is 40
+Querying 32 Segment 0, 4095 Sum is 40
+Querying 64 Segment 0, 2047 Sum is 40
+Querying 128 Segment 0, 1023 Sum is 40
+Querying 256 Segment 0, 511 Sum is 40
+Querying 512 Segment 0, 255 Sum is 40
+Querying 1024 Segment 0, 127 Sum is 40
+Querying 2048 Segment 0, 63 Sum is 40
+Querying 4096 Segment 0, 31 Sum is 40
+Querying 8192 Segment 0, 15 Sum is 40
+Querying 16384 Segment 0, 7 Sum is 40
+Querying 32768 Segment 0, 3 Sum is 21
+ Contains idx 32768 which is segment 0, 3 Addition of 21
+Querying 32769 Segment 3, 7 Sum is 19
+Querying 65538 Segment 3, 5 Sum is 19
+ Contains idx 65538 which is segment 3, 5 Addition of 19
+Querying 65539 Segment 5, 7 Sum is 0
+returning 19
+returning 40
+Querying 16385 Segment 7, 15 Sum is 0
+returning 40
+Querying 8193 Segment 15, 31 Sum is 0
+returning 40
+Querying 4097 Segment 31, 63 Sum is 0
+returning 40
+Querying 2049 Segment 63, 127 Sum is 0
+returning 40
+Querying 1025 Segment 127, 255 Sum is 0
+returning 40
+Querying 513 Segment 255, 511 Sum is 0
+returning 40
+Querying 257 Segment 511, 1023 Sum is 0
+returning 40
+Querying 129 Segment 1023, 2047 Sum is 0
+returning 40
+Querying 65 Segment 2047, 4095 Sum is 0
+returning 40
+Querying 33 Segment 4095, 8191 Sum is 0
+returning 40
+Querying 17 Segment 8191, 16383 Sum is 0
+returning 40
+Querying 9 Segment 16383, 32767 Sum is 0
+returning 40
+Querying 5 Segment 32767, 65535 Sum is 0
+returning 40
+Querying 3 Segment 65535, 131071 Sum is 0
+returning 40
+40
+Segtree Non-0s
+Segtree [1] = 40
+Segtree [2] = 40
+Segtree [4] = 40
+Segtree [8] = 40
+Segtree [16] = 40
+Segtree [32] = 40
+Segtree [64] = 40
+Segtree [128] = 40
+Segtree [256] = 40
+Segtree [512] = 40
+Segtree [1024] = 40
+Segtree [2048] = 40
+Segtree [4096] = 40
+Segtree [8192] = 40
+Segtree [16384] = 40
+Segtree [32768] = 21
+Segtree [32769] = 19
+Segtree [65536] = 3
+Segtree [65537] = 21
+Segtree [65538] = 19
+Segtree [131072] = 1
+Segtree [131073] = 2
+Segtree [131074] = 3
+Segtree [131075] = 4
+Segtree [131076] = 5

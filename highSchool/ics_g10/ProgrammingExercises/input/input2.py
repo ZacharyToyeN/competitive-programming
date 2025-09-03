@@ -1,0 +1,5 @@
+cs_mark = int(input("Computer Science Mark: "))
+math_mark = int(input("Math Mark: "))
+civics_mark = int(input("Civics Mark: "))
+gym_mark = int(input("Gym mark: "))
+print("Your Average Mark is: ", round(int(cs_mark + math_mark + civics_mark + gym_mark)/4, 1))

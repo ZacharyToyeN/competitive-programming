@@ -1,0 +1,1 @@
+print(input("First Name:") + " " + input("Last Name:") + " is about " + input("Age: ") + " years old.")

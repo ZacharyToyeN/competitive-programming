@@ -1,0 +1,11 @@
+name = input("What is your name? ")
+studentNumber = input("What is your student number? ")
+age = int(input("What is your age? "))
+bankBalance =int(input("How much money do you have in the bank? "))
+validLicense = bool(input("Do you have a valid drivers license? "))
+
+print("Name:\t\t\t" + name)
+print("Student Number:\t\t", studentNumber)
+print("Year of birth:\t\t", 2022-age)
+print("Balance:\t\t", bankBalance)
+print("Licensed to drive:\t" , validLicense)
