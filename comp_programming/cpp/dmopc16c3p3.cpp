@@ -34,18 +34,26 @@ const int MN = 5000 + 5;
 // to calculate dp[i], check from dp[0] to dp[i-1] (N^2 time) for it's kills and magic and if you can do better by killing
 // the ith ghost if possible, then update?
 
+// wtf what I thinking about back then?
+
 // cost, return
 pair<int, int> ghosts[MN];
-// kills, magic
+// ith ghost, take or not
 pair<int, int> dp[MN];
 
 int main() {
     cin.sync_with_stdio(0); cin.tie(0);
     int N, M;
     cin >> N >> M;
-    for (int i = 0; i < N; i++) {
-        cin >> ghosts[i].first >> ghosts[i].second;
+    for(int i = 0; i < N; i++) cin >> ghosts[i].first >> ghosts[i].second;
+    dp[0].second = M;
+    dp[0].first = M;
+    if(dp[0].first >= ghosts[0].first) dp[0].first = M-ghosts[0].first + ghosts[0].second;
+    for(int i = 1; i < N; i++) {
+        dp[i].second = max(dp[i-1].first, dp[i-1].second);
+        dp[i].first = max(dp[i].second, dp[i].second-ghosts[0].first + ghosts[0].second);
     }
+    cout << max(dp[N-1].first, dp[N-1].second) << endl;
     return 0;
 }
 // You need to just AC more (this is now free motivation)

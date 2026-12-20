@@ -88,5 +88,13 @@ dmopc13c3p3.py <- damn it Balint hacked my solution
 
 
 Questioning point values:
-https://dmoj.ca/problem/bf4 != https://dmoj.ca/problem/emojisearch bf4 should be like 7p
+https://dmoj.ca/problem/bf4 if not for the python 1 liner
 https://dmoj.ca/problem/dmpg16g1 15p -> 12p just realize that 3 is optimal and no extra is optimal
+
+
+// 30 min
+3p https://dmoj.ca/problem/threes
+5p https://dmoj.ca/problem/tle16c1p2 https://dmoj.ca/problem/ternarysearchtree
+5p https://dmoj.ca/problem/wc16fj1 (https://dmoj.ca/problem/bf4 without python could be here and would be harder)
+7p https://dmoj.ca/problem/nccc12s2
+7p https://dmoj.ca/problem/naq15a

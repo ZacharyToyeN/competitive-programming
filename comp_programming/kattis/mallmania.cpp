@@ -46,6 +46,7 @@ int main() {
             // cout << a << " " << b << endl;
             qu.pop();
             for(auto [dx, dy]: MOVES) {
+                if (!(a+dx >= 0 && b+dy >= 0 && a+dx <= 2000 && b+dy <= 2000)) continue;
                 if(vis[a+dx][b+dy] == -1) {
                     ans = vis[a][b] + 1;
                     break;

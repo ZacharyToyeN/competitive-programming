@@ -1,4 +1,3 @@
-# export AOC_SESSION=53616c7465645f5f0a1d06caeddd55a2b8fdc2da0396b8858eb9ede85a7d18059854ec8c273438205e876b2236b475e858a95b5d1d4e7af4a9e2d0088875a5ce
 from aocd import get_data
 import re # We learn a little regex
 text = [i.split(" ") for i in get_data(day=7, year=2023).split("\n")]

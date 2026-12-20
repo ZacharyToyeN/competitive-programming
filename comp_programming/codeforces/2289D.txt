@@ -1,0 +1,17 @@
+a,b,c,d
+ab,-b,bc,d
+ab,c,-bc,dbc
+ab,c,d,-dbc
+ab,cd,-d,-bc
+abcd,-cd,c,-bc
+abcd,-d,-c,-b
+abcd,-d,-bc, b
+abcd,-bcd,bc,-c
+a,bcd,-d,-c
+a,bc,d,-dc
+a,bc,-c,dc
+a,b,c,d
+
+ab,-b,bc,d
+ab,b,-bc,bcd
+ab,b,d,-bcd

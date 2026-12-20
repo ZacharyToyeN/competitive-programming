@@ -1,6 +1,8 @@
 .vscode
 tempCodeRunnerFile.*
 
+/__pycache__
+
 # Executables
 *.exe
 *.out

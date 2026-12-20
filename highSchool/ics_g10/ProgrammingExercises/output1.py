@@ -1,1 +1,0 @@
-print("Receipt for Sweets Purchases\n===================================================\n\n30 Chocolate Chip Cookies at $0.75 each\t$  22.50\n52 Vanillia Cookies at $0.65 each\t$  33.80\n26 Chocolate Milk at $1.75 each\t\t$  45.50\n===================================================\nTotal amount\t\t\t\t$  101.80")
